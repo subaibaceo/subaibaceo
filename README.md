@@ -1,6 +1,16 @@
 <div align="center">
 
-was inspired to do this .. ( none are mine , taken from various tumblogs )
+call me apple or ajax , he him she her they them it its i dont give a fuck just dont use only one , my gender is your choice , i lack a gender
+
+i am an so/sx 4w51 , infp , prospit heartbound , ELVF , xotxD[R]s , RLOAI / r|L|oaI , mel/phleg , EII , IF(s) ( analyze and berate me )
+
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31mwmhus2orbsycjfrxms4tc2qd4&cover_image=true&theme=natemoo-re&show_offline=true&background_color=383838&interchange=false&profanity=false&hide_remaster=false&bar_color=9a69b5&bar_color_cover=false">
+  </a>
+</p>
+
+blinkies n stamps belongs to various tumblogs , none r mine
 
 ## blinkies
 <img src=https://64.media.tumblr.com/cfbab929770790ae5dcbaa993403fb15/c7a463c96abe38a0-6d/s400x600/4dcb08ccb41a9a32ebe37ea6a79a82a0e3e86773.gifv width="150">
