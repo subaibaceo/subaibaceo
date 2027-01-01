@@ -5,8 +5,8 @@ call me apple or ajax , he him she her they them it its i dont give a fuck just 
 i am an so/sx 4w51 , infp , prospit heartbound , ELVF , xotxD[R]s , RLOAI / r|L|oaI , mel/phleg , EII , IF(s) ( analyze and berate me )
 
 <p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31mwmhus2orbsycjfrxms4tc2qd4&cover_image=true&theme=natemoo-re&show_offline=true&background_color=383838&interchange=false&profanity=false&hide_remaster=false&bar_color=9a69b5&bar_color_cover=false">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31mwmhus2orbsycjfrxms4tc2qd4&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31mwmhus2orbsycjfrxms4tc2qd4&cover_image=true&theme=novatorem&show_offline=true&background_color=333333&interchange=false&profanity=false&hide_remaster=false&bar_color=735e87&bar_color_cover=false">
   </a>
 </p>
 
